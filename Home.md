@@ -1,6 +1,6 @@
 > Welcome to the exopore wiki!
 
-All the things I read, running through the streams across Twitter (2 accounts) in an intrinsically interdisciplinary subject, systems biology, require a more graphical approach to note taking, and less 'latency' of items left afloat in no-man's land:
+All the things I read, running through the streams across Twitter (2 accounts) in an intrinsically interdisciplinary subject, systems biology, require a more [graphical](http://permut.co/Permutation-graphs-and-copermutations/) approach to note taking, and less 'latency' of items left afloat in no-man's land:
 
 - fragmentary thought, condensed into 140 characters, else left unsaid,
 - unhealthy need to provide thoughts a unitary time frame in which to exist
