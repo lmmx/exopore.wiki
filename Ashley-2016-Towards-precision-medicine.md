@@ -1,6 +1,6 @@
 ```yaml
-url:http://www.nature.com/nrg/journal/v17/n9/full/nrg.2016.86.html
-doi:10.1038/nrg.2016.86
+url:"http://www.nature.com/nrg/journal/v17/n9/full/nrg.2016.86.html"
+doi:"10.1038/nrg.2016.86"
 ```
 
 ## Abstract
