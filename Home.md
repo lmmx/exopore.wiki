@@ -1,4 +1,4 @@
-Welcome to the exopore wiki!
+> Welcome to the exopore wiki!
 
 All the things I read, running through the streams across Twitter (2 accounts) in an intrinsically interdisciplinary subject, systems biology, require a more graphical approach to note taking, and less 'latency' of items left afloat in no-man's land:
 
