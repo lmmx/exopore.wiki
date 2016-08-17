@@ -1,4 +1,4 @@
-> Welcome to the exopore wiki!
+# exopore Wiki
 
 All the things I read, running through the streams across Twitter (2 accounts) in an intrinsically interdisciplinary subject, systems biology, require a more [graphical](http://permut.co/Permutation-graphs-and-copermutations/) approach to note taking, and less 'latency' of items left afloat in no-man's land:
 
@@ -11,7 +11,7 @@ All the things I read, running through the streams across Twitter (2 accounts) i
 
 In a separate project I've been exploring the idea of attention paid to concepts (a topic of study in the construction/development of artificial neural networks - ANNs - for 'machine learning')
 
-Attention relies on heuristics
+## Attention is heuristic
 
 > - Set of mental tools used to engage with problem
 > - Set of {biases, constraints, thinking tools}
