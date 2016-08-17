@@ -23,6 +23,14 @@ In a separate project I've been exploring the idea of attention paid to concepts
   - if coupled to attentional focus, the parts that grow will be aligned with the growth of thought on the topic, and as such branch naturally rather than appear dissonantly alongside
     - in such instances, synthesis of the new items with the prior topic becomes prohibitive, even if meaningful linkage may exist
 
+## Complexity begets... ambiguity
+
+- Complexity does not beget complexity, nor stability, nor simplicity. There are lots of airy, hand-wavey aphorisms going around about it, but it's just a natural occurrence in response to inherent ecological conflict
+
+  - ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/robert-mccredie-may-stability%20and%20complexity%20in%20model%20ecosystems.png)
+
+  - Malik＋Henikoff, 2002：“Conflict begets complexity” ⇌ McCredie May：“Complex＋stable natural systems are likely fragile”
+
 - this project soon encountered a collapse from overcomplexity, failing to build due to an error
   - it is fragile, and the issue of robustness requires separate consideration
   - moreover, rather than 'fixing' its fragility, it would be better to consider the _architectural_ modifications and implementing that in a fresh iteration - which may highlight further impropriety of design.
