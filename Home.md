@@ -19,6 +19,10 @@ In a separate project I've been exploring the idea of attention paid to concepts
 — via {{copermut :: Microservices Manchester - [Architecture is Philosophy](https://github.com/lmmx/copermut/wiki/Microservices-Manchester#architecture-is-philosophy)}}
 
 - this has highlighted the value of leaving textual works open for semantic enrichment
+  - letting the reader participate through a low barrier to entry: easy access, small, modular building process on top of a textual/conceptual structure
+  - if coupled to attentional focus, the parts that grow will be aligned with the growth of thought on the topic, and as such branch naturally rather than appear dissonantly alongside
+    - in such instances, synthesis of the new items with the prior topic becomes prohibitive, even if meaningful linkage may exist
+
 - this project soon encountered a collapse from overcomplexity, failing to build due to an error
   - it is fragile, and the issue of robustness requires separate consideration
   - moreover, rather than 'fixing' its fragility, it would be better to consider the _architectural_ modifications and implementing that in a fresh iteration - which may highlight further impropriety of design.
