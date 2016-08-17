@@ -1,3 +1,5 @@
+![](https://github.com/lmmx/shots/commit/476a5ca8217e133a2c36a9fadcf75b85bf0ee82d)
+
 ```yaml
 git-repo:"lmmx/shots/"
 git-hash:"476a5ca8217e133a2c36a9fadcf75b85bf0ee82d"
