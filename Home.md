@@ -11,6 +11,13 @@ All the things I read, running through the streams across Twitter (2 accounts) i
 
 In a separate project I've been exploring the idea of attention paid to concepts (a topic of study in the construction/development of artificial neural networks - ANNs - for 'machine learning')
 
+Attention relies on heuristics
+
+> - Set of mental tools used to engage with problem
+> - Set of {biases, constraints, thinking tools}
+
+— via {{copermut :: Microservices Manchester - [Architecture is Philosophy](https://github.com/lmmx/copermut/wiki/Microservices-Manchester#architecture-is-philosophy)}}
+
 - this has highlighted the value of leaving textual works open for semantic enrichment
 - this project soon encountered a collapse from overcomplexity, failing to build due to an error
   - it is fragile, and the issue of robustness requires separate consideration
