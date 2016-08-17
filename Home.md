@@ -30,7 +30,7 @@ In a separate project I've been exploring the idea of attention paid to concepts
       - [What is microservices architecture ?](https://github.com/lmmx/copermut/wiki/Microservices-Manchester#what-is-microservices-architecture-)
       - [Architecture vs. design](https://github.com/lmmx/copermut/wiki/Microservices-Manchester#architecture-vs-design)
       - [Architecture is philosophy](https://github.com/lmmx/copermut/wiki/Microservices-Manchester#architecture-is-philosophy)
-      - [__Microservices philosophy__](https://github.com/lmmx/copermut/wiki/Microservices-Manchester#microservices-philosophy)
+      - [__Microservices philosophy__](https://github.com/lmmx/copermut/wiki/Microservices-Manchester#microservices-philosophy)  
       > - When you come down to it, you're buying into a distributed system
           - your system is going to explode into lots of pieces
 
