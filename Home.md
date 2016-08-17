@@ -26,7 +26,7 @@ In a separate project I've been exploring the idea of attention paid to concepts
 - this project soon encountered a collapse from overcomplexity, failing to build due to an error
   - it is fragile, and the issue of robustness requires separate consideration
   - moreover, rather than 'fixing' its fragility, it would be better to consider the _architectural_ modifications and implementing that in a fresh iteration - which may highlight further impropriety of design.
-    - see (notes from talk last night): `copermut :: [Microservices Manchester](https://github.com/lmmx/copermut/wiki/Microservices-Manchester)
+    - see (notes from talk last night): `copermut` :: [Microservices Manchester](https://github.com/lmmx/copermut/wiki/Microservices-Manchester)
       - [What is microservices architecture ?](https://github.com/lmmx/copermut/wiki/Microservices-Manchester#what-is-microservices-architecture-)
       - [Architecture vs. design](https://github.com/lmmx/copermut/wiki/Microservices-Manchester#architecture-vs-design)
       - [Architecture is philosophy](https://github.com/lmmx/copermut/wiki/Microservices-Manchester#architecture-is-philosophy)
