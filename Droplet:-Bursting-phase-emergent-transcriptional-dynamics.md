@@ -17,13 +17,12 @@ While I'm on the subject: see also,
    "[Ultrastrong, ultrafast and local—water induces electric fields at the surface of DNA](http://phys.org/news/2016-08-ultrastrong-ultrafast-localwater-electric-fields.html)" ([via _naivelocus_](http://naivelocus.com/post/148447584086/ultrastrong-ultrafast-and-localwater-induces))
   - ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/metacognition-lol-naive-locus-ultrastrong-ultrafast-local-water-induces-electric-fields-on-dna.png)
 
-- ...coincidentally a few days after he [posted](http://eka-mark.tumblr.com/post/147807660266/here-are-some-nice-pictures-of-small-water) a fantastic diagram from a review of water structures
+- ...coincidentally a few days after he [posted](http://eka-mark.tumblr.com/post/147807660266/here-are-some-nice-pictures-of-small-water) a fantastic diagram from a review of water H-bond network structures
 
   ![](https://raw.githubusercontent.com/lmmx/shots/8736141e3c1d04bef40aa6a8d99816a3435ba946/2016/Jul/kenta-mizuse-thesis.png.png)
  
-  > Here are some nice pictures of small water clusters from Kenta Mizuse’s thesis, Spectroscopic Investigations of Hydrogen Bond Network Structures in Water Clusters.
+  > Here are some nice pictures of small water clusters from Kenta Mizuse’s thesis, _Spectroscopic Investigations of Hydrogen Bond Network Structures in Water Clusters_.
 
-> Notice that n=6 is the minimum number of water molecules necessary for a 3D structure, and for one with 3 nearest neighbors (in clusters for n<6 each molecule has just 2 neighbors). Water molecules typically prefer to have 4 nearest neighbors (just like carbon and silicon!), but higher coordination numbers are possible.
+  > Notice that n=6 is the minimum number of water molecules necessary for a 3D structure, and for one with 3 nearest neighbors (in clusters for n<6 each molecule has just 2 neighbors). Water molecules typically prefer to have 4 nearest neighbors (just like carbon and silicon!), but higher coordination numbers are possible.
 
-> As n gets bigger, the variety of possible cluster geometries grows (one might even say explodes) combinatorially. I will probably post more pictures from this book as I read it."
-  - 
+  > As n gets bigger, the variety of possible cluster geometries grows (one might even say explodes) combinatorially. I will probably post more pictures from this book as I read it."
