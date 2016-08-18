@@ -49,7 +49,8 @@ As I've discussed in prior posts, water arranges itself in a 'hydration layer' a
 
 - on [the glycocalyx](http://biochemistri.es/post/53349228770/the-layer-of-carbohydrate-covering-cell-surfaces), "the layer of carbohydrate covering cell surfaces," the orientations of lead sugars to 'communicate' through induced water structuring(!)
 
-- on [AQP0, aquaporin 0](http://biochemistri.es/post/60583901564/the-protein-that-maintains-the-clarity-of-the-lens), 
+- on [AQP0, aquaporin 0](http://biochemistri.es/post/60583901564/the-protein-that-maintains-the-clarity-of-the-lens), `TODO:finish`
+
 
 - a mega post on many levels — definitely one of the essays I'm proudest of on here — [_The Wet IDP_](http://biochemistri.es/the-wet-idp) (that's [_intrinsically disordered protein_](http://en.wikipedia.org/wiki/Intrinsically_disordered_proteins) to the uninitiated), in which I wandered deep into the goings on at _D. E. Shaw_ research labs, a private U.S. firm doing world-renowned computational chemistry (the first private group I'd seen outside pharma and drug development).  
   
