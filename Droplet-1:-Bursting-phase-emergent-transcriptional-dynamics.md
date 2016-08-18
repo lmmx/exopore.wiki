@@ -66,7 +66,9 @@ As I've discussed in prior posts, water arranges itself in a 'hydration layer' a
 
 `TODO:triage`
 
-- [New Models of the Cell Nucleus: Crowding, Entropic Forces, Phase Separation](https://books.google.co.uk/books?id=8eq-AQAAQBAJ&pg=PA208&lpg=PA208&dq=transcriptional+burst+%22dielectric%22&source=bl&ots=HVjBxSS4KS&sig=I5f3whb2Lhn8vBB62DJBEf_iHhk&hl=en&sa=X&ved=0ahUKEwiO3P2hosvOAhUmCcAKHWfOCOIQ6AEIHDAA#v=onepage&q=transcriptional%20burst%20%22dielectric%22&f=false)
+- Hancock and Jeon (2013) [New Models of the Cell Nucleus: Crowding, Entropic Forces, Phase Separation](https://books.google.co.uk/books?id=8eq-AQAAQBAJ&pg=PA208&lpg=PA208&dq=transcriptional+burst+%22dielectric%22&source=bl&ots=HVjBxSS4KS&sig=I5f3whb2Lhn8vBB62DJBEf_iHhk&hl=en&sa=X&ved=0ahUKEwiO3P2hosvOAhUmCcAKHWfOCOIQ6AEIHDAA#v=onepage&q=transcriptional%20burst%20%22dielectric%22&f=false)
+
+  ![](https://raw.githubusercontent.com/lmmx/shots/afc66095f35e2952a5d21115a028141396e63515/2016/Aug/hancock-2013-new-models-of-the-cell-nucleus-entropic-forces-phase-sep-and-fractals.png)
 
   - (NB have access to this book as PDF, downloaded on laptop)
 
