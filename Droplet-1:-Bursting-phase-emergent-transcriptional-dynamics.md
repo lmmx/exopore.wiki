@@ -6,6 +6,8 @@ __Not so fast!__
 
 As pointed out in [[Barabasi, Bursts]] (2005), transcription is coupled to things like the bioenergetic pathway that releases the pressure of dangerous intermediates in oxidative phosphorylation (from core metabolism and energy production) into nice, friendly forms, things which can get lumped happily behind a membrane and stay there without bumping all over the place and setting off little explosions with everything they touch.
 
+- `TODO:finish this transition`
+
 ---
 
 - phase-emergence, of protein structure/conformational entropy + transcriptional dynamics themselves, explored through dielectrics, water structure (some of which are non-osmolar)
