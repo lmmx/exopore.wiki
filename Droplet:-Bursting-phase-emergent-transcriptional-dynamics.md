@@ -26,3 +26,12 @@ While I'm on the subject: see also,
   > Notice that n=6 is the minimum number of water molecules necessary for a 3D structure, and for one with 3 nearest neighbors (in clusters for n<6 each molecule has just 2 neighbors). Water molecules typically prefer to have 4 nearest neighbors (just like carbon and silicon!), but higher coordination numbers are possible.
 
   > As n gets bigger, the variety of possible cluster geometries grows (one might even say explodes) combinatorially. I will probably post more pictures from this book as I read it."
+
+## That's neat and all but what's it got to do with biochemistry?
+
+A good question, which I did ask in the back of my head even as I appreciated them.
+
+If you're a biochemist however, water should always be on your mind - it's what our cells sit in, in some form or another.
+
+As I've discussed in prior posts, water arranges itself in a 'hydration layer' around proteins, and as mentioned above it forms an electrically active one around DNA! To read about the protein hydration layer (which is really the most exciting part of the protein in many respects), check out:
+
