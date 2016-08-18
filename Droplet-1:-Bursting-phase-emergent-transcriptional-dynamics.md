@@ -61,3 +61,13 @@ As I've discussed in prior posts, water arranges itself in a 'hydration layer' a
   Put simply, it tells us about the ratio (or 'scaling') between forces of inertia and viscosity in discussions of fluid mechanics (applicable to everything from oil in underground pipes to blood in our vessels, as well as air (also a 'fluid') with birds and all manner of winged bugs.
 
   - As mentioned in the midst of the essay, I posted the MIT course notes up with all diagrams and an adjustable font size switch [here](http://biochemistri.es/life-at-low-reynolds-number) for your enjoyment, and in case you'd prefer to read the original work before my review.
+
+- - -
+
+`TODO:triage`
+
+- [New Models of the Cell Nucleus: Crowding, Entropic Forces, Phase Separation](https://books.google.co.uk/books?id=8eq-AQAAQBAJ&pg=PA208&lpg=PA208&dq=transcriptional+burst+%22dielectric%22&source=bl&ots=HVjBxSS4KS&sig=I5f3whb2Lhn8vBB62DJBEf_iHhk&hl=en&sa=X&ved=0ahUKEwiO3P2hosvOAhUmCcAKHWfOCOIQ6AEIHDAA#v=onepage&q=transcriptional%20burst%20%22dielectric%22&f=false)
+
+  - (NB have access to this book as PDF, downloaded on laptop)
+
+- [Crowding-induced transcriptional bursts dictate nucleosome and polymerase density profiles along genes](http://biorxiv.org/content/early/2016/08/18/065268), doi:[10.1101/065268](http://dx.doi.org/10.1101/065268)
