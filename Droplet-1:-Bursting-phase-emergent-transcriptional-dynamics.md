@@ -1,5 +1,13 @@
 Background: [[Barabasi: Bursts]] (2005) on my reading list
 
+As the title of this piece suggests, there's quite a lot to discuss here, so I'll be splitting this up into two parts. First off, in this post I'm going to describe hydration dynamics in biology, and then after touching on water structure and giving some further reading, I'll go into some _incredibly cool_ biophysics, on the spark of life that runs through the (slightly glassy, not quite watery) water inside cells. How that water is structured through _macromolecular crowding_, which in turn is modulated through the processes of transcription and translation which you could be mistaken for thinking are reliable, predictable workhorses steadily building up cellular infrastructure.
+
+__Not so fast!__
+
+As pointed out in [[Barabasi, Bursts]] (2005), transcription is coupled to things like the bioenergetic pathway that releases the pressure of dangerous intermediates in oxidative phosphorylation (from core metabolism and energy production) into nice, friendly forms, things which can get lumped happily behind a membrane and stay there without bumping all over the place and setting off little explosions with everything they touch.
+
+---
+
 - phase-emergence, of protein structure/conformational entropy + transcriptional dynamics themselves, explored through dielectrics, water structure (some of which are non-osmolar)
 
 - ![](https://raw.githubusercontent.com/lmmx/shots/30fa893b9cc7f666f30fde50cef0c3a9d8669fab/2016/Aug/roadblocks-macromol-crowding-polymerase-self-org.png)
@@ -40,6 +48,8 @@ As I've discussed in prior posts, water arranges itself in a 'hydration layer' a
   > Hydration plays a fascinating role in protein dynamics… Recent accounts report that the hydration layer is coupled to protein motions, like a ‘skin’ mediating the large-amplitude motions required for biological activity.
 
 - on [the glycocalyx](http://biochemistri.es/post/53349228770/the-layer-of-carbohydrate-covering-cell-surfaces), "the layer of carbohydrate covering cell surfaces," the orientations of lead sugars to 'communicate' through induced water structuring(!)
+
+- on [AQP0, aquaporin 0](http://biochemistri.es/post/60583901564/the-protein-that-maintains-the-clarity-of-the-lens), 
 
 - a mega post on many levels — definitely one of the essays I'm proudest of on here — [_The Wet IDP_](http://biochemistri.es/the-wet-idp) (that's [_intrinsically disordered protein_](http://en.wikipedia.org/wiki/Intrinsically_disordered_proteins) to the uninitiated), in which I wandered deep into the goings on at _D. E. Shaw_ research labs, a private U.S. firm doing world-renowned computational chemistry (the first private group I'd seen outside pharma and drug development).  
   
