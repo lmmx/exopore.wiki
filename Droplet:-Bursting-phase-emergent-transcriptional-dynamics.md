@@ -35,3 +35,18 @@ If you're a biochemist however, water should always be on your mind - it's what 
 
 As I've discussed in prior posts, water arranges itself in a 'hydration layer' around proteins, and as mentioned above it forms an electrically active one around DNA! To read about the protein hydration layer (which is really the most exciting part of the protein in many respects), check out:
 
+- on [haemoglobin and its structural dynamics](http://biochemistri.es/about-time), diving down into the main paper's references until I reached water:
+
+  > Hydration plays a fascinating role in protein dynamics… Recent accounts report that the hydration layer is coupled to protein motions, like a ‘skin’ mediating the large-amplitude motions required for biological activity.
+
+- on [the glycocalyx](http://biochemistri.es/post/53349228770/the-layer-of-carbohydrate-covering-cell-surfaces), "the layer of carbohydrate covering cell surfaces," the orientations of lead sugars to 'communicate' through induced water structuring(!)
+
+- a mega post on many levels — definitely one of the essays I'm proudest of on here — [_The Wet IDP_](http://biochemistri.es/the-wet-idp) (that's [_intrinsically disordered protein_](http://en.wikipedia.org/wiki/Intrinsically_disordered_proteins) to the uninitiated), in which I wandered deep into the goings on at _D. E. Shaw_ research labs, a private U.S. firm doing world-renowned computational chemistry (the first private group I'd seen outside pharma and drug development).  
+  
+  They use a supercomputer to simulate the hydration layer over these highly unpredictable protein surfaces, to peer at the fundamental models we hold about the form of biological entities (down to the very _vibration_ of their atoms).
+
+- Lastly I couldn't give a list of water-related references without [this essay on “_Life at low Reynold's number_”](http://biochemistri.es/enzymes-at-low-re). Reynold's number (Re) is a biophysical constant developed by E. M. Purcell, and presented at Harvard in 1976.
+
+  Put simply, it tells us about the ratio (or 'scaling') between forces of inertia and viscosity in discussions of fluid mechanics (applicable to everything from oil in underground pipes to blood in our vessels, as well as air (also a 'fluid') with birds and all manner of winged bugs.
+
+  - As mentioned in the midst of the essay, I posted the MIT course notes up with all diagrams and an adjustable font size switch [here](http://biochemistri.es/life-at-low-reynolds-number) for your enjoyment, and in case you'd prefer to read the original work before my review.
