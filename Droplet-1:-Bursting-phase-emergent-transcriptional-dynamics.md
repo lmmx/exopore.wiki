@@ -1,3 +1,7 @@
+<sup>`TODO:rename`</sup>
+
+- Part 1 of 2: see [[Droplet 2: Dielectric effects and ultrafast local water induced currents on DNA]]
+
 As the title of this piece suggests, there's quite a lot to discuss here, so I'll be splitting this up into two parts. First off, in this post I'm going to describe hydration dynamics in biology, and then after touching on water structure and giving some further reading, I'll go into some _incredibly cool_ biophysics, on the spark of life that runs through the (slightly glassy, not quite watery) water inside cells. How that water is structured through _macromolecular crowding_, which in turn is modulated through the processes of transcription and translation which you could be mistaken for thinking are reliable, predictable workhorses steadily building up cellular infrastructure.
 
 __Not so fast!__
