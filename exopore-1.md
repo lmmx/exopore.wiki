@@ -58,4 +58,4 @@ GitHub displays the image as `https://camo.githubusercontent.com/10147754c1a1bf0
 - My Dropbox is full
 - My GitHub was frozen without warning
 - My Google Drive account was frozen
-  - Gmail was frozen, I paid the bail but it was terrifying to realise I'd missed `███` of email (luckily news of our paper's resubmission came soon after!).
+  - Gmail was frozen, I paid after a time but it was terrifying to realise I'd missed `███` of email (luckily news of our paper came afterward)
