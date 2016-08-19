@@ -43,3 +43,12 @@ Wow this has never happened before.
 - via [Learn more](https://support.google.com/chromebook/answer/1047340?p=e_awsnap_rl&rd=1)
 
 Just as I was looking at Turing and thinking about his inner world of image, on World Photography Day and the day of my first publication, 
+
+### Aside 1: image source inspection
+
+```md
+Usually, you can refresh the page to fix the error. In your browser window, click Refresh ![Reload]
+(https://storage.googleapis.com/support-kms-prod/CB6DD814256F36B961848C42C80839756318) "Reload".
+```
+
+GitHub displays the image as `https://camo.githubusercontent.com/10147754c1a1bf0d9a2e9bdb818e69a3e29847f5/68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f737570706f72742d6b6d732d70726f642f434236444438313432353646333642393631383438433432433830383339373536333138`
