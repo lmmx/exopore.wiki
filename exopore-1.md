@@ -42,7 +42,7 @@ Wow this has never happened before.
 
 - via [Learn more](https://support.google.com/chromebook/answer/1047340?p=e_awsnap_rl&rd=1)
 
-Just as I was looking at Turing and thinking about his inner world of image, on World Photography Day and the day of my first publication, 
+Just as I was looking at Turing and thinking about his inner world of image, on World Photography Day and the day of my first publication, — “_je me mords la langue_”, _Nature doesn't stutter_
 
 ### Aside 1: image source inspection
 
