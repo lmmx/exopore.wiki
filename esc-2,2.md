@@ -37,7 +37,7 @@ https://en.wikipedia.org/wiki/Graph_coloring
 
 - [In a human readable way] this should direct the use of `(` and `[`
 
-- `{` :accept: av 3 (...)
+- `{` :accept: Av(3) `(...)`
 
 # )
 
